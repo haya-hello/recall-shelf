@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recall Shelf"
+  short_description: "Save verified decisions and recall a few relevant notes locally"
+  default_prompt: "Use $recall-shelf to find confirmed decisions for this project and cite their sources."

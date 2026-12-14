@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.zip
+.recall-shelf*
+cards/
+audit.jsonl
+manifest.json
+index.md
+*.log
+.DS_Store
+Thumbs.db
